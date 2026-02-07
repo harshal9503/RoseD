@@ -1,0 +1,135 @@
+.rose-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 2rem;
+}
+
+.rose {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.stem {
+  width: 8px;
+  height: 200px;
+  background: linear-gradient(to right, #228B22, #32CD32);
+  border-radius: 4px;
+  margin-top: 10px;
+}
+
+.leaf {
+  position: absolute;
+  width: 40px;
+  height: 30px;
+  background: #32CD32;
+  border-radius: 50%;
+}
+
+.leaf-left {
+  top: 60px;
+  left: -30px;
+  transform: rotate(-45deg);
+}
+
+.leaf-right {
+  top: 100px;
+  right: -30px;
+  transform: rotate(45deg);
+}
+
+.rose-bud {
+  width: 80px;
+  height: 80px;
+  background: linear-gradient(45deg, #ff6b8b, #ff5252);
+  border-radius: 50% 50% 0 50%;
+  transform: rotate(45deg);
+  margin-top: -40px;
+  position: relative;
+  box-shadow: 0 0 20px rgba(255, 107, 139, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.center-circle {
+  width: 30px;
+  height: 30px;
+  background: #ffcc00;
+  border-radius: 50%;
+  position: absolute;
+  z-index: 2;
+}
+
+.petal {
+  position: absolute;
+  width: 70px;
+  height: 70px;
+  background: linear-gradient(45deg, #ff6b8b, #ff4081);
+  border-radius: 50%;
+  box-shadow: 0 0 15px rgba(255, 107, 139, 0.3);
+}
+
+.petal-1 {
+  top: -20px;
+  left: 5px;
+  transform: rotate(0deg);
+}
+
+.petal-2 {
+  top: 5px;
+  right: -20px;
+  transform: rotate(72deg);
+}
+
+.petal-3 {
+  bottom: -20px;
+  right: 5px;
+  transform: rotate(144deg);
+}
+
+.petal-4 {
+  bottom: 5px;
+  left: -20px;
+  transform: rotate(216deg);
+}
+
+.petal-5 {
+  top: 5px;
+  left: -20px;
+  transform: rotate(288deg);
+}
+
+.bloom-btn {
+  margin-top: 2rem;
+  padding: 1rem 2rem;
+  font-size: 1.2rem;
+  background: linear-gradient(45deg, #ff6b8b, #ff5252);
+  color: white;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  font-family: 'Arial', sans-serif;
+  box-shadow: 0 4px 15px rgba(255, 107, 139, 0.3);
+  transition: all 0.3s ease;
+}
+
+.bloom-btn:hover {
+  box-shadow: 0 6px 20px rgba(255, 107, 139, 0.4);
+}
+
+.bloom-message {
+  margin-top: 2rem;
+  font-size: 1.5rem;
+  color: #ff6b8b;
+  text-align: center;
+  padding: 1.5rem;
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 20px;
+  box-shadow: 0 5px 20px rgba(255, 107, 139, 0.2);
+  max-width: 500px;
+  font-family: 'Brush Script MT', cursive;
+}

@@ -1,0 +1,17 @@
+.hearts-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 2;
+  overflow: hidden;
+}
+
+.heart {
+  position: absolute;
+  bottom: -50px;
+  font-size: inherit;
+  filter: drop-shadow(0 0 8px rgba(255, 0, 0, 0.3));
+}
